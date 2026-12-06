@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Tamerlan
 
-<!--
-**ProgrammerNumber5571/ProgrammerNumber5571** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+High-school student from Baku, Azerbaijan, preparing to study computer science, with a focus on AI and data.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[BackRooms](https://github.com/ProgrammerNumber5571/programmernumber5571.github.io)**: the online store I built for a vinyl record shop in Baku (React, Firebase, MongoDB). [Live site](https://programmernumber5571.github.io/)
+- **[Kiln & Clay](https://github.com/ProgrammerNumber5571/kiln-studio-wp)**: WordPress block theme and workshop booking plugin for a fictional ceramics studio
+
+## Learning
+
+Harvard CS50 (algorithms and data structures), Applied AI Camp in Geneva (machine learning), applied statistics and data analysis in R.
+
+## Languages
+
+Azerbaijani, Russian, English, French
+
+[LinkedIn](https://www.linkedin.com/in/tamerlan-babayev-378931370/)
